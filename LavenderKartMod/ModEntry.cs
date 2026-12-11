@@ -10,7 +10,7 @@ namespace LavenderKartMod
         /// <param name="helper">Provides simplified APIs for writing mods.</param>
         public override void Entry(IModHelper helper)
         {
-            helper.Events.Content.AssetRequested += OnAssetRequested; ;
+            helper.Events.Content.AssetRequested += OnAssetRequested;
         }
 
         private void OnAssetRequested(object? sender, AssetRequestedEventArgs e)
